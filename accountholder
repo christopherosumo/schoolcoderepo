@@ -1,0 +1,62 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include <string>
+using namespace std;
+
+class accountHolder {
+    protected:
+    string name;
+    public:
+     AccountHolder(string n){
+         name = n;
+     };
+     void setName( string n){
+         name = n;
+     }
+     string getname(){
+         return name;
+     }
+    
+};
+class bankAccount: public accountHolder{
+    private :
+    int AccountNumber
+    private :
+    double balance 
+    public:
+    bankAccount(string n,int accNo, double bal)
+    : AccountHolder (n){
+        AccountNumber = AccNo;
+        Balance = bal;
+    };
+
+    int getAccountNumber(){
+        return AccountNumber;
+        
+    };
+    double getBalance(){
+        return Balance ;
+    };
+    
+};
+class SavingsAccount: public BankAccount{
+    private :
+    double interestRate;
+    public:
+    SavingsAccouunt(string n, int AccNo, double bal, double rate)
+    ;BankAccount(n, AccNo, bal){
+        interestRate = rate;
+        double getinterestRate(){
+            return interestRate;
+            
+        };
+    };
+int main(){
+    SavingsAccount sa("Rachel", 12345, 5000.50, 3.5);
+    cout <<"Acount holder name : ">>sa.getName()<<endln;
+    cout <<"Account Number ; ">>sa.getAccountNumber()<<endln;
+    cout <<"Account Balance ; ">>sa.getAccountBalance()<<endln;
+    cout <<"Interest Rate ; ">>sa.getInterestRate()<<endln;
+    return 0;
+
+};
